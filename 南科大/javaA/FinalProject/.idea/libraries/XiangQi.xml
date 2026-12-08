@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="XiangQi">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/XiangQi.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
