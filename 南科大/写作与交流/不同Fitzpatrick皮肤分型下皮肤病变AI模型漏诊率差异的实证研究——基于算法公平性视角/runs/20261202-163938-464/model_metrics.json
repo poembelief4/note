@@ -1,0 +1,25 @@
+{
+  "test": {
+    "accuracy": 0.2878411910669975,
+    "macro_f1": 0.26466183187165077,
+    "loss": 4.008762359619141,
+    "n_observed_classes": 114
+  },
+  "validation_selected": {
+    "accuracy": 0.3130787037037037,
+    "macro_f1": 0.2905755132744823,
+    "loss": 4.02327299118042,
+    "n_observed_classes": 114
+  },
+  "selected_epoch": 19,
+  "epochs": 30,
+  "batch_size": 32,
+  "seed": 20261130,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "elapsed_seconds": 276.43781020000097,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "pytorch": "2.7.1+cu128",
+  "torchvision": "0.22.1+cu128",
+  "python": "3.12.16"
+}

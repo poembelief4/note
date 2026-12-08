@@ -1,0 +1,61 @@
+Training on cuda, 6845 images, 30 epochs
+First epoch: batch 1
+First epoch: batch 50
+First epoch: batch 100
+First epoch: batch 150
+First epoch: batch 200
+Epoch 01/30: validation macro F1=0.07551, best=1, elapsed=10.2s
+Epoch 02/30: validation macro F1=0.15135, best=2, elapsed=18.8s
+Epoch 03/30: validation macro F1=0.17648, best=3, elapsed=27.4s
+Epoch 04/30: validation macro F1=0.17725, best=4, elapsed=36.1s
+Epoch 05/30: validation macro F1=0.22011, best=5, elapsed=44.7s
+Epoch 06/30: validation macro F1=0.23393, best=6, elapsed=53.5s
+Epoch 07/30: validation macro F1=0.25456, best=7, elapsed=62.1s
+Epoch 08/30: validation macro F1=0.26196, best=8, elapsed=70.7s
+Epoch 09/30: validation macro F1=0.28920, best=9, elapsed=79.2s
+Epoch 10/30: validation macro F1=0.27622, best=9, elapsed=87.7s
+Epoch 11/30: validation macro F1=0.27717, best=9, elapsed=96.3s
+Epoch 12/30: validation macro F1=0.27818, best=9, elapsed=104.9s
+Epoch 13/30: validation macro F1=0.26239, best=9, elapsed=114.5s
+Epoch 14/30: validation macro F1=0.28437, best=9, elapsed=124.5s
+Epoch 15/30: validation macro F1=0.26494, best=9, elapsed=134.2s
+Epoch 16/30: validation macro F1=0.24091, best=9, elapsed=144.1s
+Epoch 17/30: validation macro F1=0.27249, best=9, elapsed=153.2s
+Epoch 18/30: validation macro F1=0.25819, best=9, elapsed=162.8s
+Epoch 19/30: validation macro F1=0.29058, best=19, elapsed=172.1s
+Epoch 20/30: validation macro F1=0.25838, best=19, elapsed=181.2s
+Epoch 21/30: validation macro F1=0.24246, best=19, elapsed=190.3s
+Epoch 22/30: validation macro F1=0.27427, best=19, elapsed=200.5s
+Epoch 23/30: validation macro F1=0.28155, best=19, elapsed=209.8s
+Epoch 24/30: validation macro F1=0.28485, best=19, elapsed=219.1s
+Epoch 25/30: validation macro F1=0.26257, best=19, elapsed=228.3s
+Epoch 26/30: validation macro F1=0.26487, best=19, elapsed=237.7s
+Epoch 27/30: validation macro F1=0.23588, best=19, elapsed=246.7s
+Epoch 28/30: validation macro F1=0.25367, best=19, elapsed=255.8s
+Epoch 29/30: validation macro F1=0.27647, best=19, elapsed=265.1s
+Epoch 30/30: validation macro F1=0.28284, best=19, elapsed=274.1s
+{
+  "test": {
+    "accuracy": 0.2878411910669975,
+    "macro_f1": 0.26466183187165077,
+    "loss": 4.008762359619141,
+    "n_observed_classes": 114
+  },
+  "validation_selected": {
+    "accuracy": 0.3130787037037037,
+    "macro_f1": 0.2905755132744823,
+    "loss": 4.02327299118042,
+    "n_observed_classes": 114
+  },
+  "selected_epoch": 19,
+  "epochs": 30,
+  "batch_size": 32,
+  "seed": 20261130,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "elapsed_seconds": 276.43781020000097,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "pytorch": "2.7.1+cu128",
+  "torchvision": "0.22.1+cu128",
+  "python": "3.12.16"
+}

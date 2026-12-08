@@ -1,0 +1,72 @@
+Checked 2048 of 11394 images
+Checked 4096 of 11394 images
+Checked 6144 of 11394 images
+Checked 8192 of 11394 images
+Checked 10240 of 11394 images
+{
+  "original_labels": 16577,
+  "archive_hash_named_images": 16577,
+  "clean_labels": 11394,
+  "clean_availability": {
+    "accepted": 11394
+  },
+  "analyzed": 11394,
+  "diseases": 114,
+  "split": {
+    "test": 2821,
+    "val": 1728,
+    "train": 6845
+  },
+  "source": {
+    "DermaAmin": 8964,
+    "Atlas Dermatologico": 2395,
+    "unknown": 35
+  },
+  "fst_split": {
+    "train": {
+      "5": 525,
+      "3": 1297,
+      "2": 2190,
+      "1": 1417,
+      "6": 220,
+      "4": 1014,
+      "0": 182
+    },
+    "val": {
+      "3": 325,
+      "4": 259,
+      "2": 551,
+      "0": 44,
+      "5": 134,
+      "1": 352,
+      "6": 63
+    },
+    "test": {
+      "3": 538,
+      "2": 908,
+      "4": 411,
+      "1": 584,
+      "5": 220,
+      "6": 90,
+      "0": 70
+    }
+  },
+  "original_fst": {
+    "3": 3308,
+    "1": 2947,
+    "2": 4808,
+    "4": 2781,
+    "6": 635,
+    "0": 565,
+    "5": 1533
+  },
+  "clean_metadata_fst": {
+    "2": 3649,
+    "1": 2353,
+    "0": 296,
+    "4": 1684,
+    "3": 2160,
+    "6": 373,
+    "5": 879
+  }
+}
