@@ -1,0 +1,64 @@
+xiangqi_save_v1
+RED TURN
+P R 0 5 10 true
+P R 1 6 10 true
+P R 2 4 10 true
+P R 3 3 10 true
+P R 4 7 10 true
+P R 5 3 8 true
+P R 6 9 8 true
+P R 7 3 4 true
+P R 8 5 3 true
+P R 9 4 1 true
+P R 10 3 1 true
+P R 11 1 7 false
+P R 12 3 7 true
+P R 13 5 7 true
+P R 14 7 7 true
+P R 15 9 7 false
+P B 0 4 2 true
+P B 1 6 1 false
+P B 2 4 1 false
+P B 3 3 1 false
+P B 4 5 3 false
+P B 5 2 1 false
+P B 6 8 1 false
+P B 7 2 1 true
+P B 8 9 8 false
+P B 9 3 8 false
+P B 10 9 7 false
+P B 11 1 4 false
+P B 12 3 4 false
+P B 13 5 4 false
+P B 14 7 4 false
+P B 15 9 4 false
+MOVES 28
+M 2 8 2 1
+M 5 1 5 2
+M 8 8 8 1
+M 5 2 5 3
+M 2 1 4 1
+M 8 3 9 3
+M 8 1 6 1
+M 9 3 9 7
+M 9 10 9 7
+M 2 3 1 3
+M 9 7 9 4
+M 1 3 1 7
+M 9 4 7 4
+M 1 7 2 7
+M 1 10 1 4
+M 2 7 2 8
+M 1 4 3 4
+M 2 8 3 8
+M 7 4 5 4
+M 5 3 4 3
+M 2 10 3 8
+M 9 1 9 8
+M 8 10 9 8
+M 7 1 5 3
+M 6 1 3 1
+M 1 1 2 1
+M 5 4 5 3
+M 4 3 4 2
+T 0
